@@ -22,7 +22,7 @@ https://drive.google.com/drive/folders/1T-dEAFyfqQM0xY6IspV9ILkPE8aDGIqL?usp=dri
   4. A dialog box will appear on the right side of the screen. This is the JSON-LD code for your showcase event. You may copy and paste this code on your event's webpage to make your showcase event's information readable by search engines and AI models.
      - If you do not know how to paste your JSON-LD code to your website, please reach out to CAPACOA. We will be happy to assist you.
   5. To send your structured data to CAPACOA and to Artsdata, click again on "JSON-LD Tools" and then on "Push to Artsdata". Do this only when your data is complete and ready to be published.
-  6. You may generate structured data for multiple event using the same sheet. To do so, right click on the "Form" tab, and select "Duplicate". You may, if wish, rename tabs in your sheet as you see fit. Then repeat steps 2 to 5 in this new tab.
+  6. You may generate structured data for multiple events using the same spreadsheet, by adding them to a different tab. To add a new tab with form fields, right click on an existing tab, and select "Duplicate". You may, if wish, rename tabs in your sheet as you see fit. Then repeat steps 2 to 5 in this new tab.
 
 ### Video tutorial
 
