@@ -21,10 +21,10 @@ https://drive.google.com/drive/folders/1T-dEAFyfqQM0xY6IspV9ILkPE8aDGIqL?usp=dri
   
   4. A dialog box will appear on the right side of the screen. This is the JSON-LD code for your showcase event. You may copy and paste this code on your event's webpage to make your showcase event's information readable by search engines and AI models.
      - If you do not know how to paste your JSON-LD code to your website, please reach out to CAPACOA. We will be happy to assist you.
+     - Tip: If you wish to add artist structured data on showcasing artists' profile pages, you can copy and paste the JSON-LD script from Artsdata. Use the search box to retrieve your artist's data record, then click "Download" and "JSON-LD for Schema.org".   
   5. To send your structured data to CAPACOA and to Artsdata, click again on "JSON-LD Tools" and then on "Push to Artsdata". Do this only when your data is complete and ready to be published.
-  6. You may generate structured data for multiple events using the same spreadsheet, by adding them to a different tab. To add a new tab with form fields, right click on an existing tab, and select "Duplicate". You may, if wish, rename tabs in your sheet as you see fit. Then repeat steps 2 to 5 in this new tab.
-
-Note: The "Push to Artsdata" feature does not directly loads the structured data to Artsdata. The data is first pushed to this GitHub repository (in the "output" directory) and then is fetched by Artsdata once per month. If you need your event's data to be loaded more quickly to Artsdata, CAPACOA can manually run the Artsdata fetch and push workflow. Just ask Frédéric at frederic.julien@capacoa.ca.
+     - Note: The "Push to Artsdata" feature does not directly loads the structured data to Artsdata. The data is first pushed to this GitHub repository (in the "output" directory) and then is fetched by Artsdata once per month. If you need your event's data to be loaded more quickly to Artsdata, CAPACOA can manually run the Artsdata fetch and push workflow. Just ask Frédéric at frederic.julien@capacoa.ca.
+  7. You may generate structured data for multiple events using the same spreadsheet, by adding them to a different tab. To add a new tab with form fields, right click on an existing tab, and select "Duplicate". You may, if wish, rename tabs in your sheet as you see fit. Then repeat steps 2 to 5 in this new tab.
 
 ### Video tutorial
 
