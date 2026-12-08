@@ -24,6 +24,8 @@ https://drive.google.com/drive/folders/1T-dEAFyfqQM0xY6IspV9ILkPE8aDGIqL?usp=dri
   5. To send your structured data to CAPACOA and to Artsdata, click again on "JSON-LD Tools" and then on "Push to Artsdata". Do this only when your data is complete and ready to be published.
   6. You may generate structured data for multiple events using the same spreadsheet, by adding them to a different tab. To add a new tab with form fields, right click on an existing tab, and select "Duplicate". You may, if wish, rename tabs in your sheet as you see fit. Then repeat steps 2 to 5 in this new tab.
 
+Note: The "Push to Artsdata" feature does not directly loads the structured data to Artsdata. The data is first pushed to this GitHub repository (in the "output" directory) and then is fetched by Artsdata once per month. If you need your event's data to be loaded more quickly to Artsdata, CAPACOA can manually run the Artsdata fetch and push workflow. Just ask Frédéric at frederic.julien@capacoa.ca.
+
 ### Video tutorial
 
 - [Video tutorial](https://drive.google.com/file/d/18s5j23Fe5nDQ8ois02uhOLCPTss34iXD/view?usp=drive_link) (duration: 5:15)
