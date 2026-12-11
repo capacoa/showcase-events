@@ -800,6 +800,134 @@
             "name": "CAPACOA",
             "sameAs": "http://kg.artsdata.ca/resource/K16-211"
          }
+      ],
+      "performer": [
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Amanda Martinez",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-6001"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Ammoye",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-6011"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Burnstick",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5090"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Chants Libres",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5139"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Emilie-Claire Barlow",
+            "sameAs": "http://kg.artsdata.ca/resource/K12-48"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Grand Poney",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5997"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Inn Echo",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-6010"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Jenn Goodwin",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5998"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Kellylee Evans",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-6000"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Akpik Theatre",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5108"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Theaturtle",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5992"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "L'Aubergine",
+            "sameAs": "http://kg.artsdata.ca/resource/K10-184"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "La Fille Du Laitier",
+            "sameAs": "http://kg.artsdata.ca/resource/K10-484"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Lemon Bucket Orchestra",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-6009"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Monks",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5993"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Quartetto Gelato",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-6002"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Shakura S'Aida",
+            "sameAs": "http://kg.artsdata.ca/resource/K12-327"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Siibii",
+            "sameAs": "http://kg.artsdata.ca/resource/K4-563"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "The Kif-Kif Sisters",
+            "sameAs": "http://kg.artsdata.ca/resource/K2-5999"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Alternative Facts",
+            "sameAs": "http://www.wikidata.org/entity/Q135829371"
+         },
+         {
+            "@type": "Thing",
+            "additionalType": "http://dbpedia.org/ontology/Agent",
+            "name": "Black Grace",
+            "sameAs": "http://www.wikidata.org/entity/Q4920848"
+         }
       ]
    },
    {
